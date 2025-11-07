@@ -1,0 +1,6 @@
+com\example\limit\service\LimitServiceService.class
+com\example\limit\LimitServiceApplication.class
+com\example\limit\web\LimitServiceController.class
+com\example\limit\service\CollateralGrpcClient.class
+com\example\limit\domain\LimitServiceEntity.class
+com\example\limit\repo\LimitServiceRepository.class

@@ -1,0 +1,6 @@
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\domain\LimitServiceEntity.java
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\LimitServiceApplication.java
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\repo\LimitServiceRepository.java
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\service\CollateralGrpcClient.java
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\service\LimitServiceService.java
+D:\Projects\hnb_microservices_project\limit-service\src\main\java\com\example\limit\web\LimitServiceController.java

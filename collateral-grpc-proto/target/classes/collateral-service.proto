@@ -1,0 +1,27 @@
+
+syntax = "proto3";
+
+option java_package = "com.example.collateral.grpc";
+option java_multiple_files = true;
+
+message CollateralServiceEntity {
+
+    int32 id = 1;
+    string reference = 2;
+    string status = 3;
+    double amount = 4;
+
+}
+
+message CollateralServiceRequest {
+    int32 id = 1;
+}
+
+message CollateralServiceResponse {
+    repeated CollateralServiceEntity entities = 1;
+}
+
+service CollateralServiceGrpc {
+    rpc listAll (CollateralServiceRequest) returns (CollateralServiceResponse);
+    rpc create (CollateralServiceEntity) returns (CollateralServiceEntity);
+}

@@ -1,0 +1,6 @@
+com\example\collateral\CollateralServiceApplication.class
+com\example\collateral\domain\CollateralServicePojo.class
+com\example\collateral\grpc\CollateralServiceGrpcImpl.class
+com\example\collateral\service\CollateralServiceService.class
+com\example\collateral\repo\CollateralServiceRepository.class
+com\example\collateral\service\CollateralServiceServiceImpl.class
