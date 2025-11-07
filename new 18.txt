@@ -1,0 +1,19 @@
+Ad@fermion#2025
+c-RituY@ad.crisil.com
+
+https://rdesk.crisil.com
+
+
+
+mvc final
+cqrs patters
+
+“Can one borrower be connected with several groups, or should our system allow only one group per borrower?”
+
+If borrower can be in only one group, system is simple.
+If borrower can be in many groups, system needs extra logic and mapping to show correctly in search and reports.
+
+
+
+Akshay, Rajesh, and krishna added read.ai meeting notes to the meeting (recording enabled). View Privacy Policy: https://www.read.ai/pp. To opt out and delete this recording, click here: https://app.read.ai/analytics/opt-out/01K8MNYREV13CN4P09THGXB6AE
+ 
